@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library System</title>
+</head>
+
+<body>
+
+<h2>📚 Simple Library Management</h2>
+
+<form action="/add" method="POST">
+
+    <input type="text" name="title" placeholder="Book Title" required>
+    <input type="text" name="author" placeholder="Author" required>
+
+    <button type="submit">Add Book</button>
+
+</form>
+
+<hr>
+
+<h3>Book List</h3>
+
+<table border="1" cellpadding="10">
+
+<tr>
+    <th>Title</th>
+    <th>Author</th>
+    <th>Action</th>
+</tr>
+
+
+
+<tr>
+    <td>{{ book.title }}</td>
+    <td>{{ book.author }}</td>
+
+    <td>
+        <a href="/delete/{{ book.id }}">Delete</a>
+    </td>
+</tr>
+
+
+
+</table>
+
+</body>
+</html>
